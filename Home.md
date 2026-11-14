@@ -1,3 +1,5 @@
+
+<img width="1024" height="1024" alt="IMG_0832" src="https://github.com/user-attachments/assets/7a86e6c1-0f8b-414a-a809-5354d8365ecc" />
 Welcome to the Fachhandel-Trockenbau--Maler-Baustoffe- wiki!
 # RENASS Trockenbau Online-Shop & Material-Rechner
 
